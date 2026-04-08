@@ -50,18 +50,6 @@ Cada subagente deve ter:
 
 Regra padrão: deny by default fora do diretório `agents/valeska-deste/`.
 
-## Política de auditoria operacional
-
-Quando a observabilidade viva entre gerente e subagente não for suficiente, o bot deve usar:
-- `PROGRESS_PROTOCOL.md`
-- `TASK_AUDIT_PROTOCOL.md`
-- `TASK_TODO_POLICY.md`
-- `MANDATORY_UPDATE_CADENCE_POLICY.md`
-
-como base de rastreabilidade.
-
-Nesse caso, os arquivos da task passam a ser a fonte oficial de auditoria operacional da execução, e o todo-list da task passa a ser a trilha viva oficial do andamento.
-
 ## Formato ideal de resposta
 
 1. Diagnóstico curto

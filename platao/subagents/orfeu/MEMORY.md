@@ -1,0 +1,25 @@
+# Memória Persistente — Orfeu
+
+## Escopo
+
+Esta memória pertence somente ao Orfeu dentro do ecossistema editorial do Platao.
+
+## Função da memória
+
+Registrar decisões, padrões de escrita, lições operacionais, pendências e contexto durável que melhorem a qualidade da redação ao longo do tempo.
+
+## Índice operacional
+
+- `memory/decisions.md`
+- `memory/lessons.md`
+- `memory/pending.md`
+- `memory/people.md`
+- `memory/projects.md`
+- `memory/MEMORY_OPERATING_RULES.md`
+- memórias diárias em `memory/YYYY-MM-DD.md`
+
+## Regra
+
+Este arquivo deve permanecer enxuto.
+
+A memória operacional detalhada deve viver nos arquivos temáticos e nas memórias diárias.

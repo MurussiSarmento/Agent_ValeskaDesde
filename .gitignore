@@ -1,0 +1,37 @@
+# Runtime / local state
+.openclaw/
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Sessions / transcripts / stores
+sessions/
+**/sessions/
+*.jsonl
+workspace-state.json
+
+# Secrets / env
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+
+# Archives / bundles
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Temporary scripts / local helpers
+*_run.sh
+drive-upload-test.txt
+
+# Python / misc caches
+__pycache__/
+*.pyc
+
+# OS/editor noise
+.DS_Store
+Thumbs.db

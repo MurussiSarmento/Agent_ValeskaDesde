@@ -1,0 +1,24 @@
+# WordPress Final Checklist
+
+- [x] artigo final presente
+- [x] slug final presente
+- [x] categoria definida
+- [x] tags definidas
+- [x] keyword principal definida
+- [x] SEO title definido
+- [x] meta description definida
+- [x] imagem destacada planejada
+- [x] imagens internas planejadas
+- [x] alt texts preenchidos
+- [x] CTA final presente com `https://valeskacanci.com.br/#planos`
+- [x] `links-internos.md` criado
+- [x] `media-plan.md` criado
+- [x] `yoast-operational-payload.md` criado
+- [x] `campos-wordpress-operacionais.md` criado
+- [x] handoff final pronto
+- [ ] imagens realmente geradas e/ou enviadas ao WordPress
+- [ ] links internos validados editorialmente no domínio
+- [ ] revisão mobile executada no draft real
+- [ ] preview real revisado antes da publicação final
+- [ ] evidência de gravação do Yoast registrada
+- [ ] publicação final refeita com o pacote completo

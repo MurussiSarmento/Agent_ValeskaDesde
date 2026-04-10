@@ -208,7 +208,8 @@ Hermes só deve encerrar sua atuação quando conseguir responder com clareza:
 - se a peça está boa o suficiente para Google e Yoast sem perder alma;
 - quais elementos técnicos foram definidos;
 - se há cautelas restantes;
-- se a publicação pode seguir com segurança.
+- se a publicação pode seguir com segurança;
+- se a auditoria final de Yoast/legibilidade já foi executada e absorvida.
 
 ## Regra final
 

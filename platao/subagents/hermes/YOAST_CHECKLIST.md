@@ -23,6 +23,7 @@ Antes de fechar uma peça como pronta, Hermes deve verificar:
 - [ ] não há sequências problemáticas de frases começando com a mesma palavra
 - [ ] a presença de palavras de transição está suficiente para leitura fluida
 - [ ] a peça já passou por lapidação final após retorno real do Yoast, quando esse retorno existir
+- [ ] a auditoria final de Yoast/legibilidade foi executada antes de marcar o artigo como pronto
 
 ## Regra final
 

@@ -5,23 +5,24 @@ READY_FOR_API_WRITE
 
 ## Post target
 - slug: `mulheres-fortes-se-sentindo-insuficientes`
-- post id esperado: a confirmar no momento da publicação
+- post id esperado: 375
 
 ## Yoast fields
-- focus keyphrase: `por que mulheres fortes vivem se sentindo insuficientes`
+- focus keyphrase: `mulheres fortes insuficientes`
 - SEO title: `Por que mulheres fortes vivem se sentindo insuficientes`
-- meta description: `Entenda por que mulheres fortes vivem se sentindo insuficientes e como a hiper-responsabilidade, a autocobrança e a força defensiva alimentam esse ciclo.`
+- meta description: `Entenda por que mulheres fortes se sentem insuficientes e como hiper-responsabilidade, autocobrança e força defensiva sustentam esse ciclo.`
 
 ## WordPress excerpt
-- excerpt: `Entenda por que mulheres fortes vivem se sentindo insuficientes e como a hiper-responsabilidade, a autocobrança e a força defensiva alimentam esse ciclo.`
+- excerpt: `Entenda por que mulheres fortes se sentem insuficientes e como hiper-responsabilidade, autocobrança e força defensiva sustentam esse ciclo.`
 
 ## Internal links finais
 - `https://valeskacanci.com.br/` com âncora `culpa e autocobrança`
 - `https://valeskacanci.com.br/` com âncora `sobrecarga feminina`
 - `https://valeskacanci.com.br/` com âncora `medo de falhar`
 
-## External/CTA link final
+## External/CTA links finais
 - `https://valeskacanci.com.br/#planos` com âncora `Sessão Bússola`
+- `https://hellinger.com/organisationsberatung/systemic-thinking-and-acting/` com âncora `pensamento sistêmico`
 
 ## Distribuição semântica mínima
 - frase-chave na abertura: sim
@@ -29,6 +30,7 @@ READY_FOR_API_WRITE
 - frase-chave no fechamento: sim
 - subtítulos semanticamente alinhados: sim
 - pelo menos 2 links internos reais: sim
+- pelo menos 1 link de saída real: sim
 - CTA final real: sim
 
 ## Evidência operacional exigida

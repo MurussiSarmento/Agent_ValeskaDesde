@@ -12,6 +12,7 @@ Cada subagente deve operar com escopo mínimo e responsabilidade clara.
 - `keyword-researcher/`
 - `briefing-architect/`
 - `article-writer/`
+- `humanizadora/`
 - `seo-editor/`
 - `wordpress-publisher/`
 - `content-repurposer/`

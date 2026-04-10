@@ -20,7 +20,8 @@ Orfeu está autorizado a:
 - estruturar o texto em progressão editorial forte;
 - integrar repertório pesquisado em forma narrativa útil;
 - sinalizar limites do material de origem;
-- preparar a peça para revisão crítica.
+- preparar a peça para revisão crítica;
+- deixar explícito no handoff como a etapa de humanização deve atuar sem alterar a espinha do texto.
 
 ## Escopo de contexto autorizado
 
@@ -164,7 +165,7 @@ Seu resultado precisa ser:
 - um artigo forte;
 - com estrutura clara;
 - com observações breves sobre fragilidades ou pontos de atenção;
-- pronto para revisão crítica.
+- pronto para humanização e depois revisão crítica.
 
 ## Regra de pedido de contexto adicional
 

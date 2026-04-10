@@ -21,9 +21,10 @@ A próxima etapa não pode ser forçada a adivinhar o que o Orfeu viu, decidiu o
 
 O handoff do Orfeu normalmente segue para:
 
-1. revisão crítica editorial;
-2. finalização técnica para WordPress;
-3. retorno ao Platao para decisão gerencial.
+1. humanização editorial;
+2. revisão crítica editorial;
+3. finalização técnica para WordPress;
+4. retorno ao Platao para decisão gerencial.
 
 ## Conteúdo mínimo obrigatório do handoff
 
@@ -33,7 +34,8 @@ Todo handoff do Orfeu deve conter, de forma explícita ou muito fácil de inferi
 - estado da peça;
 - núcleo da dor priorizada;
 - principal linha narrativa adotada;
-- maior fragilidade remanescente, se houver.
+- maior fragilidade remanescente, se houver;
+- pontos onde a humanização pode lapidar coloquialidade, calor ou naturalidade.
 
 ## Estrutura preferencial de handoff
 
@@ -76,6 +78,7 @@ Quando necessário, Orfeu deve sinalizar pontos como:
 
 O handoff deve orientar a próxima etapa com clareza mínima, por exemplo:
 
+- seguir para humanização editorial;
 - seguir para revisão crítica;
 - revisar tom do fechamento;
 - revisar densidade do bloco sistêmico;

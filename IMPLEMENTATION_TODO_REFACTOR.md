@@ -37,5 +37,5 @@ Status: em execução
 - [x] Revisar consistência do sistema novo
 
 ### Fase 5 — Teste
-- [ ] Preparar artigo piloto no novo fluxo
+- [x] Preparar artigo piloto no novo fluxo
 - [ ] Validar ganhos e ajustar

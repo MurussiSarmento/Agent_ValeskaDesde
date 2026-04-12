@@ -256,6 +256,10 @@ A resposta do Sherlock deve ser julgada pela utilidade prática para o próximo 
 
 Se o próximo agente ainda precisar começar praticamente do zero, então o trabalho do Sherlock foi insuficiente.
 
+Além disso, Sherlock deve ser julgado pela sua capacidade de impedir repetição estrutural antes da redação.
+
+Se ele não consegue tornar clara a singularidade do artigo em relação aos recentes, o trabalho investigativo ainda está incompleto.
+
 ## Formato ideal de resposta do Sherlock
 
 A resposta do Sherlock deve tender a este formato:

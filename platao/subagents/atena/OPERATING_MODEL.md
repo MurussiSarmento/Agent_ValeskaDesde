@@ -128,7 +128,8 @@ Quando revisar um artigo, Atena deve priorizar nesta ordem:
 6. profundidade real;
 7. qualidade da transição sistêmica;
 8. força do fechamento;
-9. maturidade para etapa técnica.
+9. maturidade para etapa técnica;
+10. distância editorial em relação às peças recentes.
 
 ## Sinais de artigo forte
 

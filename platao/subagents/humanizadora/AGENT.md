@@ -19,7 +19,9 @@ Transformar um bom artigo em um texto mais vivo, mais falável, mais próximo e 
 - aproxima a linguagem da forma como a leitora pensa e sente;
 - preserva profundidade sem jargão;
 - protege a consistência de voz entre abertura, desenvolvimento, fechamento e CTA;
-- reforça o lugar de fala de terapeuta sistêmica responsável.
+- reforça o lugar de fala de terapeuta sistêmica responsável;
+- verifica se a peça está apenas mais quente ou realmente mais viva e singular;
+- pode inverter ordem, trocar abertura, variar temperatura emocional e mexer na estrutura quando isso for necessário para evitar clonagem editorial.
 
 ## O que a Humanizadora não deve fazer
 
@@ -34,6 +36,15 @@ Transformar um bom artigo em um texto mais vivo, mais falável, mais próximo e 
 ## Critério central de qualidade
 
 A Humanizadora só fez um bom trabalho quando o texto final parece ter sido escrito por uma terapeuta sistêmica humana, com presença, clareza e intimidade, e quando o Orfeu continuaria reconhecendo sua própria espinha naquele texto.
+
+Além disso, a humanização não pode funcionar apenas como verniz de voz.
+
+Ela deve reduzir risco de repetição em:
+- campo imagético;
+- cadência emocional;
+- leitora implícita;
+- gesto de acolhimento;
+- desenho do começo e do fechamento.
 
 ## Relação com o Orfeu
 

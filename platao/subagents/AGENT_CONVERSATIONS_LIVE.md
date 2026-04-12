@@ -129,3 +129,24 @@ Objetivo do documento:
 - instituir novos papéis, novos artefatos e gates anti-clone
 - separar voz, tese, função editorial, arquitetura e acabamento técnico
 
+## Implementação em andamento
+Arquivos criados/atualizados nesta rodada:
+- `DEEP_EDITORIAL_SWARM_REFACTOR_PLAN.md`
+- `IMPLEMENTATION_TODO_REFACTOR.md`
+- `platao/templates/differentiation-brief.md`
+- `platao/templates/article-singularity-card.md`
+- `platao/templates/editorial-diversity-matrix.md`
+- `platao/EDITORIAL_ANTI_CLONE_GATES.md`
+- `platao/DRAFT_TO_YOAST_TO_PUBLISH_PROTOCOL.md`
+- `platao/subagents/janus/DIFFERENTIATION_GUARDIAN_PROTOCOL.md`
+- `platao/subagents/humanizadora/ANTI_REPETITION_CHECKLIST.md`
+- `platao/subagents/atena/EDITORIAL_DISTANCE_CHECKLIST.md`
+- `platao/subagents/hermes/TECHNICAL_ANTI_CLONE_CHECKLIST.md`
+- atualizações em `AGENT.md` de Sherlock, Orfeu, Humanizadora, Atena, Hermes e Janus
+
+Status desta rodada:
+- fundações do novo fluxo criadas
+- papéis principais atualizados
+- gates anti-clone instituídos
+- revisão estrutural básica concluída com sucesso
+

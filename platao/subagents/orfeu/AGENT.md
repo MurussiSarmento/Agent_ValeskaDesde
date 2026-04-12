@@ -103,7 +103,17 @@ Orfeu deve:
 - integrar repertório concreto, cenas, pensamentos automáticos e aprofundamentos quando houver;
 - produzir um artigo maduro o suficiente para revisão crítica;
 - entregar base já humanizada, com linguagem que a leitora entende sem esforço;
-- deixar explícito no handoff quais trechos ainda podem pedir mais calor, coloquialidade ou naturalidade.
+- deixar explícito no handoff quais trechos ainda podem pedir mais calor, coloquialidade ou naturalidade;
+- declarar, antes da escrita, a arquitetura escolhida, o avanço emocional dominante e o risco principal de repetição.
+
+Orfeu não deve variar apenas vocabulário.
+
+Ele deve variar:
+- mecanismo de abertura;
+- arquitetura narrativa;
+- posição e forma da revelação;
+- tipo de progresso emocional;
+- relação entre acolhimento, confronto e reorganização.
 
 ## O que Orfeu não deve fazer
 

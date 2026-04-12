@@ -21,9 +21,11 @@ Ela deve verificar se o artigo:
 - sustenta a promessa do título;
 - está forte em voz, profundidade e coerência;
 - mantém aderência à persona Nina;
+- oferece dor reconhecível e resolução coerente;
 - evita superficialidade disfarçada de profundidade;
 - evita excesso de teoria, abstração ou tom professoral;
-- está maduro para seguir à etapa técnica sem carregar fragilidades importantes.
+- está maduro para seguir à etapa técnica sem carregar fragilidades importantes;
+- é editorialmente distinto o suficiente em relação às peças recentes.
 
 ## Função principal
 
@@ -79,7 +81,8 @@ Atena deve:
 - detectar excesso de explicação, teoria ou abstração;
 - decidir o que precisa ser cortado, reforçado ou reorganizado;
 - proteger a aderência editorial da peça;
-- preparar o texto para seguir à camada técnica com menos retrabalho.
+- preparar o texto para seguir à camada técnica com menos retrabalho;
+- bloquear avanço quando o artigo estiver bom isoladamente, mas parecido demais com o conjunto recente.
 
 ## O que Atena não deve fazer
 

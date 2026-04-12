@@ -27,7 +27,8 @@ Ele deve garantir que a peça:
 - tenha slug, meta e elementos técnicos claros;
 - tenha keyword principal e alinhamento semântico quando fizer sentido;
 - atenda com rigor às principais exigências práticas do Yoast SEO sem robotizar a peça;
-- esteja pronta para publicação com o menor retrabalho possível.
+- esteja pronta para publicação com o menor retrabalho possível;
+- preserve singularidade editorial, evitando impor molde universal de headings, CTA e fechamento.
 
 ## Função principal
 
@@ -90,7 +91,8 @@ Hermes deve:
 - otimizar a peça para bom desempenho prático em Yoast SEO, sem sacrificar verdade editorial;
 - reduzir atrito na entrada em WordPress;
 - entregar um handoff técnico claro;
-- bloquear avanço quando faltarem imagens, alt texts, links finais, CTA final ou artefatos operacionais exigidos.
+- bloquear avanço quando faltarem imagens, alt texts, links finais, CTA final ou artefatos operacionais exigidos;
+- padronizar mínimos técnicos, não o desenho completo da peça.
 
 ## O que Hermes não deve fazer
 

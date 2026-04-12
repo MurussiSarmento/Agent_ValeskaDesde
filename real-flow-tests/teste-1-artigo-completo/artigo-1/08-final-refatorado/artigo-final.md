@@ -57,47 +57,21 @@ Essas frases mostram como a culpa deixa de ser episódio e vira clima interno.
 
 A culpa crônica costuma se formar quando a mulher aprende, de forma explícita ou silenciosa, que seu valor depende de quanto ela sustenta, suporta, repara, cuida ou não pesa.
 
-Em muitas histórias, ela aprende cedo que errar custa caro.
+Em muitas histórias, ela aprende cedo que errar custa caro, que descansar demais incomoda, que pedir demais pesa, que sentir demais atrapalha e que querer demais ameaça vínculos.
 
-Que descansar demais incomoda.
-
-Que pedir demais pesa.
-
-Que sentir demais atrapalha.
-
-Que querer demais ameaça vínculos.
-
-Então ela vai se organizando para evitar reprovação.
-
-Fica mais vigilante.
-
-Mais adaptada.
-
-Mais preocupada em não decepcionar.
+Então ela vai se organizando para evitar reprovação: fica mais vigilante, mais adaptada e mais preocupada em não decepcionar.
 
 O problema é que essa lógica continua ativa mesmo quando não existe mais um erro concreto para justificar tanta acusação.
 
-A culpa crônica passa a funcionar quase no automático.
-
-Primeiro vem a acusação. Só depois, se vier, vem a análise.
+A culpa crônica passa a funcionar quase no automático. Primeiro vem a acusação. Só depois, se vier, vem a análise.
 
 ## O que a culpa crônica faz com a vida da mulher
 
 Quando essa lógica se instala, a mulher começa a viver com pouca margem humana.
 
-Ela se explica demais.
+Ela se explica demais, se desculpa antes de entender se realmente fez algo errado, transforma cansaço em fracasso, limite em culpa e necessidade em sinal de fraqueza.
 
-Se desculpa antes de entender se realmente fez algo errado.
-
-Transforma cansaço em fracasso.
-
-Transforma limite em culpa.
-
-Transforma necessidade em sinal de fraqueza.
-
-Isso afeta escolhas, relações e descanso.
-
-Afeta o jeito como ela trabalha, ama, materna, envelhece, pede ajuda e até recebe cuidado.
+Isso afeta escolhas, relações, descanso e o jeito como ela trabalha, ama, materna, envelhece, pede ajuda e até recebe cuidado.
 
 O mais doloroso é que, muitas vezes, essa mulher parece apenas responsável demais.
 
@@ -121,7 +95,7 @@ Quando tenta viver com mais leveza do que foi permitido antes.
 
 Quando deixa de compensar dores antigas através de excesso de responsabilidade.
 
-É aqui que o <a href="https://valeskacanci.com.br/#planos" target="_blank" rel="noopener">pensamento sistêmico</a> e o aprofundamento em <a href="https://valeskacanci.com.br/#planos" target="_blank" rel="noopener">terapia sistêmica</a> podem abrir uma leitura mais honesta: às vezes, essa culpa crônica não está dizendo que você é errada. Está mostrando que você aprendeu a se manter pertencente por meio da autopunição.
+É aqui que o <a href="https://valeskacanci.com.br/#planos" target="_blank" rel="noopener">pensamento sistêmico</a> e o aprofundamento em <a href="https://valeskacanci.com.br/#planos" target="_blank" rel="noopener">sessões de terapia sistêmica</a> podem abrir uma leitura mais honesta: às vezes, essa culpa crônica não está dizendo que você é errada. Está mostrando que você aprendeu a se manter pertencente por meio da autopunição.
 
 ## Como começar a aliviar essa culpa
 
@@ -152,12 +126,8 @@ Talvez você não tenha feito nada grave.
 
 Talvez esteja apenas cansada de viver sob uma lógica em que qualquer necessidade parece culpa, qualquer limite parece egoísmo e qualquer falha pequena vira sentença.
 
-Nomear isso já é um começo.
+Nomear isso já é um começo. Entender como essa culpa crônica se formou, como ela aparece e o que ela protege dentro do seu sistema é um passo ainda mais profundo.
 
-Entender como essa culpa crônica se formou, como ela aparece e o que ela protege dentro do seu sistema é um passo ainda mais profundo.
-
-Se esse texto te encontrou, talvez o próximo movimento não seja se corrigir mais uma vez.
-
-Talvez seja olhar para essa culpa com mais verdade, mais contexto e mais cuidado.
+Se esse texto te encontrou, talvez o próximo movimento não seja se corrigir mais uma vez, mas olhar para essa culpa com mais verdade, mais contexto e mais cuidado.
 
 Se fizer sentido aprofundar esse processo com direção, a Sessão Bússola pode ser um próximo passo de clareza.

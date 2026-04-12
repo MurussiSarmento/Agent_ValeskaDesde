@@ -79,6 +79,19 @@ Mesmo com variações de formato, o artigo do Orfeu tende a seguir uma lógica e
 6. possibilidade real;
 7. CTA coerente.
 
+## Estrutura lógica obrigatória
+Além da progressão emocional, Orfeu deve respeitar uma espinha editorial clara:
+
+1. dor vivida;
+2. definição do fenômeno;
+3. manifestação concreta na vida da mulher;
+4. mecanismo do problema;
+5. leitura sistêmica;
+6. pequeno passo de solução;
+7. abertura para a Sessão Bússola.
+
+Se o texto entrar cedo demais em abstração, interpretação ou sistêmico sem construir o caminho, a redação falhou.
+
 ## Relação com a abertura
 
 A abertura deve:
@@ -150,7 +163,12 @@ Orfeu deve:
 - usar linguagem acessível;
 - evitar jargão excessivo;
 - evitar parecer doutrinário;
-- fazer a transição de forma natural.
+- fazer a transição de forma natural;
+- explicar qual sistema está em jogo;
+- mostrar mecanismo, relações e efeito concreto;
+- traduzir o sistêmico para vivência observável.
+
+Se o sistêmico só nomear e não explicar, o texto falhou.
 
 ## Relação com SEO
 
@@ -267,7 +285,12 @@ Orfeu deve cortar tudo que:
 - explica demais o que já estava claro;
 - quebra o ritmo;
 - enfraquece a dor central;
-- entra só porque veio no dossiê, mas não ajuda a peça.
+- entra só porque veio no dossiê, mas não ajuda a peça;
+- só contextualiza sem gerar ganho real;
+- soa inteligente, mas não entrega inteligência útil.
+
+Pergunta obrigatória por bloco:
+- o que a leitora aprende, entende ou diferencia aqui que ainda não tinha entendido?
 
 ## Como Orfeu deve decidir o que reforçar
 
